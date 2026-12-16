@@ -1,1 +1,33 @@
 my name is Ashish
+
+Node js Backed
+for run file
+node filename.extension
+eg:- node fsCurd.js
+---nodemon----
+nodemon filename.extesion
+nodemon fsCurd.js
+----take input from cmd-----
+write:-
+nodemon filename.extension operation filename content
+eg:- nodemon fsCurd.js write blue "this is a color"
+read:- 
+nodemon fsCurd.js read blue
+update:-
+nodemon fsCrud.js update blue "this is a color"
+delete:-
+nodemon fsCurd.js delete blue
+search:-
+nodemon fsCurd.js search  red
+
+package.json:-
+npm init (for create custom package.json)
+
+colors:-
+npm i colors (install dependency)
+
+node_module:-
+npm i (for install node module based dependency install)
+
+nodemon:-
+npm i nodemon
